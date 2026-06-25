@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Азамат & Эльвира</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,600&family=Montserrat:wght@200;400&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { margin: 0; background-color: #fdfaf6; font-family: 'Montserrat', sans-serif; color: #5a5a5a; }
+        
+        /* Секция 1: Обложка */
+        .hero { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; border: 15px solid #fff; position: relative; }
+        .hero::before { content: "❊"; font-size: 50px; color: #b7b7a4; margin-bottom: 20px; }
+        h1 { font-family: 'Cormorant Garamond', serif; font-size: 3.5rem; color: #8a9a5b; margin: 0; }
+        .date-hero { font-size: 1.2rem; letter-spacing: 5px; margin-top: 10px; }
+
+        /* Секция 2: Календарь */
+        .details { padding: 80px 20px; text-align: center; max-width: 500px; margin: auto; }
+        .calendar-card { background: #fff; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 15px; font-size: 0.9rem; margin-top: 20px; }
+        .heart { color: #d68c8c; font-size: 1.5rem; } /* Сердечко вместо кружка */
+        
+        /* Секция 3: Адрес и карта */
+        .location { margin-top: 60px; padding: 40px; border-top: 1px solid #e0e0e0; }
+        .map-btn { display: inline-block; margin-top: 20px; padding: 15px 30px; background: #8a9a5b; color: white; text-decoration: none; border-radius: 30px; transition: 0.3s; }
+        .map-btn:hover { background: #6b7a4d; }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Азамат & Эльвира</h1>
+        <div class="date-hero">18.07.2026</div>
+        <a href="#details" style="margin-top: 40px; color: #b7b7a4; text-decoration: none;">↓</a>
+    </section>
+
+    <section id="details" class="details">
+        <div class="calendar-card">
+            <h3>Июль 2026</h3>
+            <div class="grid">
+                <div>Пн</div><div>Вт</div><div>Ср</div><div>Чт</div><div>Пт</div><div>Сб</div><div>Вс</div>
+                <div></div><div></div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div>
+                <div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div>
+                <div>13</div><div>14</div><div>15</div><div>16</div><div>17</div>
+                <div class="heart">♥</div> <!-- Сердечко на 18 число -->
+                <div>19</div><div>20</div><div>21</div><div>22</div><div>23</div><div>24</div><div>25</div>
+            </div>
+        </div>
+
+        <div class="location">
+            <p>Будем ждать вас в ресторане «Хванчкара»</p>
+            <p><strong>Балашиха, ул. Советская, д. 36</strong></p>
+            <a href="https://yandex.ru/maps/-/CDuJmZ2k" target="_blank" class="map-btn">Построить маршрут</a>
+        </div>
+    </section>
+
+</body>
+</html>
